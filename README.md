@@ -51,8 +51,8 @@ reproducibility/
 
 ```bash
 # Clone the repository
-git clone [repository-url]
-cd reproducibility
+git clone [[repository-url](https://github.com/Ulvi-Movs/AgnoUQ)]
+cd AgnoUQ
 
 # Create virtual environment (recommended)
 python -m venv venv
